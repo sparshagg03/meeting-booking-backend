@@ -1,0 +1,65 @@
+[
+  {
+    "executiveId": "exec-cto",
+    "name": "Priya Raman",
+    "email": "cto.tester@example.com",
+    "title": "Chief Technology Officer",
+    "bio": "Oversees engineering, platform reliability, security engineering and the technology roadmap.",
+    "topics": [
+      "cloud architecture",
+      "AI and machine learning",
+      "product engineering",
+      "DevOps",
+      "technical roadmap",
+      "cybersecurity",
+      "network security"
+    ],
+    "calendarId": "55c17071d197689c1b82823ab0ce8974d09728997135fcb7373ff780145a7588@group.calendar.google.com",
+    "timezone": "Asia/Kolkata",
+    "workStart": "09:00",
+    "workEnd": "18:00",
+    "active": true
+  },
+  {
+    "executiveId": "exec-cfo",
+    "name": "Arjun Mehta",
+    "email": "arjun.mehta@demo-exec.example",
+    "title": "Chief Financial Officer",
+    "bio": "Leads finance, budgeting and planning, procurement and vendor contracts, pricing, investments, and audit and compliance.",
+    "topics": [
+      "budgeting",
+      "financial planning",
+      "procurement",
+      "pricing",
+      "investments",
+      "audit and compliance",
+      "vendor contracts"
+    ],
+    "calendarId": "4c335a1a0ea0e8bcbb65e9e1fdd29f72f2020bb1968cc839597750cab9f84f20@group.calendar.google.com",
+    "timezone": "Asia/Kolkata",
+    "workStart": "09:00",
+    "workEnd": "18:00",
+    "active": true
+  },
+  {
+    "executiveId": "exec-chro",
+    "name": "Neha Kapoor",
+    "email": "neha.kapoor@demo-exec.example",
+    "title": "Chief Human Resources Officer",
+    "bio": "Leads people strategy: hiring, employee wellbeing, performance and growth, compensation and benefits, and workplace policy.",
+    "topics": [
+      "hiring",
+      "employee wellbeing",
+      "performance reviews",
+      "learning and development",
+      "compensation and benefits",
+      "workplace policy",
+      "diversity and inclusion"
+    ],
+    "calendarId": "18633595220a153eec9e3d0cb146d4637ebc10971bc070b9c6687651b1a1db65@group.calendar.google.com",
+    "timezone": "Asia/Kolkata",
+    "workStart": "09:00",
+    "workEnd": "18:00",
+    "active": true
+  }
+]

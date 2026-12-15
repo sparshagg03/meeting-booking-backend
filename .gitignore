@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.ruff_cache/
+.env
+secrets/
+*service-account*.json
+calendar-demo-*.json
+.claude/settings.local.json
+
+# Local hand-off / documentation files (not committed)
+/INTEGRATION*.md
+/API.md
+/docs/
